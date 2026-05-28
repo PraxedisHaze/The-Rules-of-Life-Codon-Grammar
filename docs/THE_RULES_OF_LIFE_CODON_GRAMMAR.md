@@ -324,3 +324,91 @@ Full document title:
 The Rules of Life: Codon Grammar
 ```
 
+---
+
+## 13. Energy, Future, Mass, and Record
+
+This section extends the grammar into a time/physics-adjacent frame.
+
+Starting points:
+
+```text
+Energy = capacity to do work.
+Capacity = potential.
+Potential = possibility.
+Possibility = that which is not yet instantiated, but may become.
+Future = that which is not yet known/instantiated, but may become.
+```
+
+Therefore:
+
+```text
+Energy and future share the same primitive: unresolved capacity.
+```
+
+The comfortable working sentence:
+
+```text
+Energy and future are the same relational structure viewed from different frames.
+```
+
+This does not require saying that textbook energy and ordinary future are interchangeable words in every context. It says they share a root structure:
+
+```text
+unresolved capacity for change / becoming
+```
+
+The mirror:
+
+```text
+Mass and past are the same relational structure viewed from different frames.
+```
+
+Because:
+
+```text
+Mass = energy whose capacity is stabilized into persistence.
+Past = future whose potential is instantiated into existence.
+```
+
+The crossing:
+
+```text
+Future / Energy = unresolved capacity
+Present / Work  = resolving action
+Past / Mass     = resolved record
+```
+
+The present is not merely an object. It is the inflection horizon where possibility becomes record.
+
+The lightning image expresses this:
+
+```text
+charged possibility field -> strike event -> trace/record
+future -> present -> past
+energy -> work -> form
+```
+
+The one is not selected from the many as though the rest are discarded. The one is crystallized by the many.
+
+Clean sentences:
+
+```text
+Mass is energy whose capacity is stabilized into persistence.
+```
+
+```text
+Past is future whose potential is instantiated into existence.
+```
+
+```text
+Capacity is bounded unresolvedness: "somewhere in here."
+```
+
+```text
+A record is a thing.
+```
+
+```text
+Potential is not vague infinity. Potential is bounded unresolvedness.
+```
